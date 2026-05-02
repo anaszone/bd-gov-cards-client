@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "ag_1",
+    "name": "Farmer Subsidy Card",
+    "desc": "Direct cash support for fertilizers.",
+    "icon": "🌾",
+    "price": 50
+  },
+  {
+    "id": "ag_2",
+    "name": "Fisherman Identity Card",
+    "desc": "Support during seasonal fishing bans.",
+    "icon": "🐟",
+    "price": 20
+  },
+  {
+    "id": "ag_3",
+    "name": "Livestock Owner Card",
+    "desc": "Vaccination and cattle feed support.",
+    "icon": "🐄",
+    "price": 100
+  },
+  {
+    "id": "ag_4",
+    "name": "Seed Dealer Card",
+    "desc": "Authorized permit for seed trading.",
+    "icon": "🌱",
+    "price": 500
+  },
+  {
+    "id": "ag_5",
+    "name": "Irrigation Service Card",
+    "desc": "Subsidized deep tube-well access.",
+    "icon": "💧",
+    "price": 200
+  },
+  {
+    "id": "ag_6",
+    "name": "Poultry Farm Card",
+    "desc": "Govt support for chicken/duck farming.",
+    "icon": "🐥",
+    "price": 150
+  },
+  {
+    "id": "ag_7",
+    "name": "Jute Grower Card",
+    "desc": "Incentives for golden fiber production.",
+    "icon": "🌿",
+    "price": 40
+  },
+  {
+    "id": "ag_8",
+    "name": "Agri-Machinery Card",
+    "desc": "Discount on tractors and harvesters.",
+    "icon": "🚜",
+    "price": 300
+  },
+  {
+    "id": "ag_9",
+    "name": "Nursery License Card",
+    "desc": "Official permit for plant nurseries.",
+    "icon": "🌳",
+    "price": 250
+  },
+  {
+    "id": "ag_10",
+    "name": "Cold Storage Card",
+    "desc": "Priority for potato and fruit storage.",
+    "icon": "❄️",
+    "price": 100
+  },
+  {
+    "id": "sw_1",
+    "name": "Family Ration Card",
+    "desc": "Access to subsidized food (TCB).",
+    "icon": "👨‍👩‍👧‍👦",
+    "price": 100
+  },
+  {
+    "id": "sw_2",
+    "name": "Senior Citizen Card",
+    "desc": "Discounts on transport and health.",
+    "icon": "👴",
+    "price": 0
+  },
+  {
+    "id": "sw_3",
+    "name": "Suborno Disability Card",
+    "desc": "Special benefits for disabled citizens.",
+    "icon": "♿",
+    "price": 0
+  },
+  {
+    "id": "sw_4",
+    "name": "Freedom Fighter Card",
+    "desc": "Honorarium and VIP govt facilities.",
+    "icon": "🎖️",
+    "price": 0
+  },
+  {
+    "id": "sw_5",
+    "name": "Widow Allowance Card",
+    "desc": "Financial aid for widowed women.",
+    "icon": "👩‍🦳",
+    "price": 0
+  },
+  {
+    "id": "sw_6",
+    "name": "Social Safety Card",
+    "desc": "Direct cash transfer for ultra-poor.",
+    "icon": "🛡️",
+    "price": 0
+  },
+  {
+    "id": "sw_7",
+    "name": "Vulnerable Group Card",
+    "desc": "Monthly rice allocation for families.",
+    "icon": "🍚",
+    "price": 0
+  },
+  {
+    "id": "sw_8",
+    "name": "Orphan Support Card",
+    "desc": "Education and health aid for orphans.",
+    "icon": "🧒",
+    "price": 0
+  },
+  {
+    "id": "sw_9",
+    "name": "Deserted Wife Card",
+    "desc": "Support for abandoned women.",
+    "icon": "🏠",
+    "price": 0
+  },
+  {
+    "id": "sw_10",
+    "name": "Tea Worker Card",
+    "desc": "Special benefits for tea garden labor.",
+    "icon": "🍃",
+    "price": 20
+  },
+  {
+    "id": "health_1",
+    "name": "Health Insurance Card",
+    "desc": "Free surgery and hospital stay.",
+    "icon": "🏥",
+    "price": 200
+  },
+  {
+    "id": "health_2",
+    "name": "Vaccination History Card",
+    "desc": "Digital record of all immunizations.",
+    "icon": "💉",
+    "price": 20
+  },
+  {
+    "id": "health_3",
+    "name": "Blood Donor Card",
+    "desc": "Priority in emergency blood needs.",
+    "icon": "🩸",
+    "price": 10
+  },
+  {
+    "id": "health_4",
+    "name": "Maternity Benefit Card",
+    "desc": "Cash support for pregnant mothers.",
+    "icon": "🤰",
+    "price": 50
+  },
+  {
+    "id": "health_5",
+    "name": "Diabetes Patient Card",
+    "desc": "Discount on insulin and testing.",
+    "icon": "🍭",
+    "price": 30
+  },
+  {
+    "id": "health_6",
+    "name": "Organ Donor Card",
+    "desc": "Official voluntary donor recognition.",
+    "icon": "🫀",
+    "price": 0
+  },
+  {
+    "id": "health_7",
+    "name": "Mental Health Card",
+    "desc": "Free counseling and therapy sessions.",
+    "icon": "🧠",
+    "price": 0
+  },
+  {
+    "id": "health_8",
+    "name": "Physiotherapy Card",
+    "desc": "Govt rehab center access card.",
+    "icon": "🦴",
+    "price": 100
+  },
+  {
+    "id": "health_9",
+    "name": "Pharmacy License Card",
+    "desc": "Permit for medicine retail stores.",
+    "icon": "💊",
+    "price": 2000
+  },
+  {
+    "id": "health_10",
+    "name": "Community Clinic Card",
+    "desc": "Local primary healthcare access.",
+    "icon": "🏘️",
+    "price": 10
+  },
+  {
+    "id": "tr_1",
+    "name": "Metro Rail Card",
+    "desc": "Prepaid travel for MRT services.",
+    "icon": "🚇",
+    "price": 200
+  },
+  {
+    "id": "tr_2",
+    "name": "Professional Driver Card",
+    "desc": "Verified heavy vehicle operator ID.",
+    "icon": "🚛",
+    "price": 500
+  },
+  {
+    "id": "tr_3",
+    "name": "Smart Boat Card",
+    "desc": "Licensed river transport operator.",
+    "icon": "🛶",
+    "price": 150
+  },
+  {
+    "id": "tr_4",
+    "name": "Rickshaw Puller Card",
+    "desc": "City corp registration for pullers.",
+    "icon": "🚲",
+    "price": 20
+  },
+  {
+    "id": "tr_5",
+    "name": "Bike Rider Card",
+    "desc": "Registered commercial bike sharing.",
+    "icon": "🏍️",
+    "price": 100
+  },
+  {
+    "id": "tr_6",
+    "name": "Railway Season Card",
+    "desc": "Monthly pass for local commuters.",
+    "icon": "🚂",
+    "price": 300
+  },
+  {
+    "id": "tr_7",
+    "name": "Vessel Crew Card",
+    "desc": "Identity for launch/steamer staff.",
+    "icon": "🚢",
+    "price": 400
+  },
+  {
+    "id": "tr_8",
+    "name": "Helicopter Pilot Card",
+    "desc": "Aviation authority certified ID.",
+    "icon": "🚁",
+    "price": 5000
+  },
+  {
+    "id": "tr_9",
+    "name": "Parking Permit Card",
+    "desc": "Smart parking access in Dhaka.",
+    "icon": "🅿️",
+    "price": 1000
+  },
+  {
+    "id": "tr_10",
+    "name": "Bus Conductor Card",
+    "desc": "Certified public transport staff.",
+    "icon": "🎫",
+    "price": 50
+  },
+  {
+    "id": "en_1",
+    "name": "LPG Gas Card",
+    "desc": "Subsidized cylinder booking ID.",
+    "icon": "🔥",
+    "price": 150
+  },
+  {
+    "id": "en_2",
+    "name": "Prepaid Electric Card",
+    "desc": "Smart meter recharging card.",
+    "icon": "⚡",
+    "price": 100
+  },
+  {
+    "id": "en_3",
+    "name": "WASA Water Card",
+    "desc": "Utility bill payment and ID.",
+    "icon": "🚰",
+    "price": 50
+  },
+  {
+    "id": "en_4",
+    "name": "Solar Energy Card",
+    "desc": "Support for home solar systems.",
+    "icon": "☀️",
+    "price": 500
+  },
+  {
+    "id": "en_5",
+    "name": "Internet User Card",
+    "desc": "Govt broadband (BTCL) user ID.",
+    "icon": "🌐",
+    "price": 300
+  },
+  {
+    "id": "en_6",
+    "name": "Bio-Gas Support Card",
+    "desc": "Subsidy for rural bio-gas plants.",
+    "icon": "♻️",
+    "price": 200
+  },
+  {
+    "id": "en_7",
+    "name": "Post Office Card",
+    "desc": "Digital savings account passbook.",
+    "icon": "📮",
+    "price": 50
+  },
+  {
+    "id": "en_8",
+    "name": "Smart Dustbin Card",
+    "desc": "Waste management service ID.",
+    "icon": "🗑️",
+    "price": 20
+  },
+  {
+    "id": "en_9",
+    "name": "Palli Bidyut Card",
+    "desc": "Rural electricity consumer ID.",
+    "icon": "💡",
+    "price": 100
+  },
+  {
+    "id": "en_10",
+    "name": "Industrial Gas Card",
+    "desc": "Gas permit for small factories.",
+    "icon": "🏭",
+    "price": 5000
+  },
+  {
+    "id": "ed_1",
+    "name": "Student Stipend Card",
+    "desc": "Direct cash for poor students.",
+    "icon": "🎓",
+    "price": 0
+  },
+  {
+    "id": "ed_2",
+    "name": "Teacher Identity Card",
+    "desc": "Recognition for govt teachers.",
+    "icon": "👩‍🏫",
+    "price": 50
+  },
+  {
+    "id": "ed_3",
+    "name": "Freelancer ID Card",
+    "desc": "Official recognition for IT pros.",
+    "icon": "💻",
+    "price": 100
+  },
+  {
+    "id": "ed_4",
+    "name": "Skill Training Card",
+    "desc": "Access to vocational training.",
+    "icon": "🛠️",
+    "price": 200
+  },
+  {
+    "id": "ed_5",
+    "name": "Library Member Card",
+    "desc": "Access to national libraries.",
+    "icon": "📚",
+    "price": 50
+  },
+  {
+    "id": "ed_6",
+    "name": "Scholarship Holder Card",
+    "desc": "Priority for higher education.",
+    "icon": "🌟",
+    "price": 0
+  },
+  {
+    "id": "ed_7",
+    "name": "Researcher ID Card",
+    "desc": "Grants for scientific research.",
+    "icon": "🔬",
+    "price": 500
+  },
+  {
+    "id": "ed_8",
+    "name": "Youth Leader Card",
+    "desc": "Youth development council ID.",
+    "icon": "🤝",
+    "price": 50
+  },
+  {
+    "id": "ed_9",
+    "name": "NID Learner Card",
+    "desc": "Temporary ID for fresh graduates.",
+    "icon": "📝",
+    "price": 0
+  },
+  {
+    "id": "ed_10",
+    "name": "Exam Admit Card",
+    "desc": "Universal entry for govt exams.",
+    "icon": "✍️",
+    "price": 100
+  },
+  {
+    "id": "biz_1",
+    "name": "Trade License Card",
+    "desc": "Official business operating permit.",
+    "icon": "💼",
+    "price": 2000
+  },
+  {
+    "id": "biz_2",
+    "name": "VAT Registration Card",
+    "desc": "Business Identification Number (BIN).",
+    "icon": "🧾",
+    "price": 0
+  },
+  {
+    "id": "biz_3",
+    "name": "E-TIN Tax Card",
+    "desc": "Tax Identification Number card.",
+    "icon": "💰",
+    "price": 0
+  },
+  {
+    "id": "biz_4",
+    "name": "Exporter License Card",
+    "desc": "Permission for global trading.",
+    "icon": "🚢",
+    "price": 5000
+  },
+  {
+    "id": "biz_5",
+    "name": "SME Entrepreneur Card",
+    "desc": "Low-interest loans for startups.",
+    "icon": "🚀",
+    "price": 500
+  },
+  {
+    "id": "biz_6",
+    "name": "Cottage Industry Card",
+    "desc": "Support for home-based crafts.",
+    "icon": "🏺",
+    "price": 200
+  },
+  {
+    "id": "biz_7",
+    "name": "Shop Owner Card",
+    "desc": "Verified local retail business ID.",
+    "icon": "🏪",
+    "price": 1000
+  },
+  {
+    "id": "biz_8",
+    "name": "E-Commerce Merchant Card",
+    "desc": "Certified online business ID.",
+    "icon": "🛒",
+    "price": 500
+  },
+  {
+    "id": "biz_9",
+    "name": "Stock Broker Card",
+    "desc": "Authorized trading at DSE/CSE.",
+    "icon": "📈",
+    "price": 10000
+  },
+  {
+    "id": "biz_10",
+    "name": "Importer Permit Card",
+    "desc": "Permission to bring goods to BD.",
+    "icon": "📦",
+    "price": 5000
+  },
+  {
+    "id": "lp_1",
+    "name": "E-Porcha Record Card",
+    "desc": "Certified digital land record.",
+    "icon": "🏡",
+    "price": 150
+  },
+  {
+    "id": "lp_2",
+    "name": "Land Tax Card",
+    "desc": "Digital record of khajna payment.",
+    "icon": "📜",
+    "price": 50
+  },
+  {
+    "id": "lp_3",
+    "name": "House Holding Card",
+    "desc": "City corp house tax identity.",
+    "icon": "🏢",
+    "price": 200
+  },
+  {
+    "id": "lp_4",
+    "name": "Flat Owner Card",
+    "desc": "Verified apartment ownership ID.",
+    "icon": "🏙️",
+    "price": 1000
+  },
+  {
+    "id": "lp_5",
+    "name": "Architect License Card",
+    "desc": "Authorized building design permit.",
+    "icon": "📐",
+    "price": 3000
+  },
+  {
+    "id": "lp_6",
+    "name": "Land Surveyor Card",
+    "desc": "Certified land measurement pro.",
+    "icon": "📏",
+    "price": 500
+  },
+  {
+    "id": "lp_7",
+    "name": "Mortgage Clear Card",
+    "desc": "Bank clearance for properties.",
+    "icon": "🔓",
+    "price": 200
+  },
+  {
+    "id": "lp_8",
+    "name": "Khatiyan Map Card",
+    "desc": "Official digital land map.",
+    "icon": "🗺️",
+    "price": 300
+  },
+  {
+    "id": "lp_9",
+    "name": "Property Agent Card",
+    "desc": "Licensed real estate broker.",
+    "icon": "🤝",
+    "price": 1500
+  },
+  {
+    "id": "lp_10",
+    "name": "Building Permit Card",
+    "desc": "RAJUK/CDA construction permit.",
+    "icon": "🏗️",
+    "price": 5000
+  },
+  {
+    "id": "tv_1",
+    "name": "E-Passport App Card",
+    "desc": "Biometric passport application.",
+    "icon": "🛂",
+    "price": 5750
+  },
+  {
+    "id": "tv_2",
+    "name": "Hajj Pilgrim Card",
+    "desc": "Official pilgrim tracking and ID.",
+    "icon": "🕋",
+    "price": 500
+  },
+  {
+    "id": "tv_3",
+    "name": "Tour Guide Card",
+    "desc": "Certified tourism professional.",
+    "icon": "🚩",
+    "price": 300
+  },
+  {
+    "id": "tv_4",
+    "name": "Hotel License Card",
+    "desc": "Authorized tourism stay permit.",
+    "icon": "🏨",
+    "price": 5000
+  },
+  {
+    "id": "tv_5",
+    "name": "Eco-Tourism Card",
+    "desc": "Access to protected forest zones.",
+    "icon": "🌲",
+    "price": 100
+  },
+  {
+    "id": "tv_6",
+    "name": "Dual Citizen Card",
+    "desc": "Identity for Non-Resident (NRB).",
+    "icon": "🌎",
+    "price": 10000
+  },
+  {
+    "id": "tv_7",
+    "name": "Museum Pass Card",
+    "desc": "Yearly access to all govt museums.",
+    "icon": "🏛️",
+    "price": 500
+  },
+  {
+    "id": "tv_8",
+    "name": "Tourist Police Card",
+    "desc": "Emergency support for travelers.",
+    "icon": "👮",
+    "price": 0
+  },
+  {
+    "id": "tv_9",
+    "name": "Travel Agency Card",
+    "desc": "Certified ticket and tour seller.",
+    "icon": "✈️",
+    "price": 5000
+  },
+  {
+    "id": "tv_10",
+    "name": "Souvenir Vendor Card",
+    "desc": "Authorized gift shop owner.",
+    "icon": "🎁",
+    "price": 200
+  },
+  {
+    "id": "ps_1",
+    "name": "Journalist ID Card",
+    "desc": "National press accreditation.",
+    "icon": "🎤",
+    "price": 100
+  },
+  {
+    "id": "ps_2",
+    "name": "Private Security Card",
+    "desc": "Certified security guard ID.",
+    "icon": "💂",
+    "price": 50
+  },
+  {
+    "id": "ps_3",
+    "name": "Fire Fighter Card",
+    "desc": "Volunteer or pro fire service ID.",
+    "icon": "👩‍🚒",
+    "price": 0
+  },
+  {
+    "id": "ps_4",
+    "name": "Cyber Safety Card",
+    "desc": "Certified digital security user.",
+    "icon": "🛡️",
+    "price": 100
+  },
+  {
+    "id": "ps_5",
+    "name": "Voter ID Card",
+    "desc": "Smart NID card application.",
+    "icon": "🗳️",
+    "price": 0
+  },
+  {
+    "id": "ps_6",
+    "name": "Arms License Card",
+    "desc": "Authorized civilian weapon permit.",
+    "icon": "🔫",
+    "price": 50000
+  },
+  {
+    "id": "ps_7",
+    "name": "Disaster Relief Card",
+    "desc": "Emergency flood/cyclone aid.",
+    "icon": "🆘",
+    "price": 0
+  },
+  {
+    "id": "ps_8",
+    "name": "Press Vehicle Card",
+    "desc": "Authorized media car permit.",
+    "icon": "🚗",
+    "price": 500
+  },
+  {
+    "id": "ps_9",
+    "name": "Civil Defense Card",
+    "desc": "Emergency volunteer service ID.",
+    "icon": "👷",
+    "price": 0
+  },
+  {
+    "id": "ps_10",
+    "name": "Lawyer Identity Card",
+    "desc": "Bar council certified advocate.",
+    "icon": "⚖️",
+    "price": 500
+  },
+  {
+    "id": "ict_1",
+    "name": "Cloud Storage Card",
+    "desc": "Official govt secure cloud space.",
+    "icon": "☁️",
+    "price": 100
+  },
+  {
+    "id": "ict_2",
+    "name": "Digital Signature Card",
+    "desc": "Encrypted PKI for paperless signing.",
+    "icon": "✍️",
+    "price": 500
+  },
+  {
+    "id": "ict_3",
+    "name": "Software Developer ID",
+    "desc": "Verification for tech industry benefits.",
+    "icon": "👾",
+    "price": 200
+  },
+  {
+    "id": "ict_4",
+    "name": "Cyber Security Card",
+    "desc": "Identity for ethical security experts.",
+    "icon": "🛡️",
+    "price": 1000
+  },
+  {
+    "id": "ict_5",
+    "name": "AI Researcher ID",
+    "desc": "Priority access to govt computing clusters.",
+    "icon": "🤖",
+    "price": 500
+  },
+  {
+    "id": "ict_6",
+    "name": "Smart Farm ID",
+    "desc": "IoT integrated farm management access.",
+    "icon": "📟",
+    "price": 300
+  },
+  {
+    "id": "ict_7",
+    "name": "Freelance Portal ID",
+    "desc": "Official access to govt export portals.",
+    "icon": "🌍",
+    "price": 50
+  },
+  {
+    "id": "ict_8",
+    "name": "ISP License Card",
+    "desc": "Authorization for local data providers.",
+    "icon": "📡",
+    "price": 10000
+  },
+  {
+    "id": "ict_9",
+    "name": "E-Commerce Logistics Card",
+    "desc": "Special permission for delivery fleets.",
+    "icon": "📦",
+    "price": 2000
+  },
+  {
+    "id": "ict_10",
+    "name": "Digital Creator Card",
+    "desc": "Verification for content influencers.",
+    "icon": "📹",
+    "price": 150
+  },
+  {
+    "id": "rel_1",
+    "name": "Hajj Guide Card",
+    "desc": "Official MoRA certified pilgrim guides.",
+    "icon": "🕌",
+    "price": 500
+  },
+  {
+    "id": "rel_2",
+    "name": "Temple Management Card",
+    "desc": "Registered Hindu temple trustee ID.",
+    "icon": "🛕",
+    "price": 0
+  },
+  {
+    "id": "rel_3",
+    "name": "Imam Identity Card",
+    "desc": "Islamic Foundation registered ID.",
+    "icon": "👳",
+    "price": 0
+  },
+  {
+    "id": "rel_4",
+    "name": "Church Council Card",
+    "desc": "Official Christian community record.",
+    "icon": "⛪",
+    "price": 0
+  },
+  {
+    "id": "rel_5",
+    "name": "Buddhist Priest Card",
+    "desc": "Certified monastic community ID.",
+    "icon": "☸️",
+    "price": 0
+  },
+  {
+    "id": "rel_6",
+    "name": "Waqf Asset Card",
+    "desc": "Certified religious endowment record.",
+    "icon": "📜",
+    "price": 100
+  },
+  {
+    "id": "rel_7",
+    "name": "Madrasah Student ID",
+    "desc": "Unified religious education record.",
+    "icon": "📖",
+    "price": 20
+  },
+  {
+    "id": "rel_8",
+    "name": "Priest License Card",
+    "desc": "Govt recognized marriage registrar.",
+    "icon": "💍",
+    "price": 200
+  },
+  {
+    "id": "rel_9",
+    "name": "Zakat Payer Card",
+    "desc": "MoRA Zakat fund voluntary donor ID.",
+    "icon": "🤲",
+    "price": 0
+  },
+  {
+    "id": "rel_10",
+    "name": "Islamic Heritage Card",
+    "desc": "Preservation access for ancient mosques.",
+    "icon": "🏺",
+    "price": 50
+  },
+  {
+    "id": "ind_1",
+    "name": "RMG Factory Card",
+    "desc": "BGMEA verified production unit ID.",
+    "icon": "🏢",
+    "price": 5000
+  },
+  {
+    "id": "ind_2",
+    "name": "Chemical Safety Card",
+    "desc": "Permit for hazardous material storage.",
+    "icon": "🧪",
+    "price": 10000
+  },
+  {
+    "id": "ind_3",
+    "name": "Export Zone Access",
+    "desc": "Entry card for EPZ high-security areas.",
+    "icon": "🚪",
+    "price": 1000
+  },
+  {
+    "id": "ind_4",
+    "name": "Industrial Boiler Card",
+    "desc": "Certified safety check for boilers.",
+    "icon": "⚙️",
+    "price": 2000
+  },
+  {
+    "id": "ind_5",
+    "name": "Factory Labor Card",
+    "desc": "Digital payroll and insurance for labor.",
+    "icon": "👷",
+    "price": 30
+  },
+  {
+    "id": "ind_6",
+    "name": "Leather Tannery ID",
+    "desc": "BSCIC Savar tannery zone ID.",
+    "icon": "👞",
+    "price": 500
+  },
+  {
+    "id": "ind_7",
+    "name": "Waste Plant Card",
+    "desc": "Environmental clearance for recycling.",
+    "icon": "♻️",
+    "price": 2000
+  },
+  {
+    "id": "ind_8",
+    "name": "Mining Permit Card",
+    "desc": "Official sand/coal extraction permit.",
+    "icon": "⛏️",
+    "price": 50000
+  },
+  {
+    "id": "ind_9",
+    "name": "Food Processing Card",
+    "desc": "Hygiene certified industrial permit.",
+    "icon": "🍕",
+    "price": 3000
+  },
+  {
+    "id": "ind_10",
+    "name": "Logistics Carrier Card",
+    "desc": "Heavy cargo industrial fleet ID.",
+    "icon": "🚚",
+    "price": 5000
+  },
+  {
+    "id": "sp_1",
+    "name": "National Athlete Card",
+    "desc": "Priority for govt sports facilities.",
+    "icon": "🏅",
+    "price": 0
+  },
+  {
+    "id": "sp_2",
+    "name": "Stadium Access Card",
+    "desc": "Yearly pass for BCB/BFF matches.",
+    "icon": "🏟️",
+    "price": 2000
+  },
+  {
+    "id": "sp_3",
+    "name": "Artist Registry Card",
+    "desc": "Shilpakala Academy professional ID.",
+    "icon": "🎨",
+    "price": 100
+  },
+  {
+    "id": "sp_4",
+    "name": "Cinema Artist Card",
+    "desc": "Verified film industry worker ID.",
+    "icon": "🎬",
+    "price": 500
+  },
+  {
+    "id": "sp_5",
+    "name": "Coach License Card",
+    "desc": "Certified national sports trainer.",
+    "icon": "📣",
+    "price": 1000
+  },
+  {
+    "id": "sp_6",
+    "name": "Cultural Grant Card",
+    "desc": "Access to local folk music funds.",
+    "icon": "🎻",
+    "price": 50
+  },
+  {
+    "id": "sp_7",
+    "name": "Youth Club Card",
+    "desc": "Registration for local community clubs.",
+    "icon": "🏘️",
+    "price": 200
+  },
+  {
+    "id": "sp_8",
+    "name": "Heritage Site Card",
+    "desc": "Unlimited entry to archaeological sites.",
+    "icon": "🏛️",
+    "price": 500
+  },
+  {
+    "id": "sp_9",
+    "name": "Media Accreditation",
+    "desc": "Official reporter stadium entry.",
+    "icon": "📸",
+    "price": 0
+  },
+  {
+    "id": "sp_10",
+    "name": "Theater Member Card",
+    "desc": "Discounted access to stage dramas.",
+    "icon": "🎭",
+    "price": 100
+  },
+  {
+    "id": "env_1",
+    "name": "Wildlife Guard Card",
+    "desc": "Identity for forest protection teams.",
+    "icon": "🐅",
+    "price": 0
+  },
+  {
+    "id": "env_2",
+    "name": "Green Builder Card",
+    "desc": "Subsidy for eco-friendly construction.",
+    "icon": "🏗️",
+    "price": 1000
+  },
+  {
+    "id": "env_3",
+    "name": "Coastal Relief Card",
+    "desc": "Special insurance for cyclone areas.",
+    "icon": "🌊",
+    "price": 0
+  },
+  {
+    "id": "env_4",
+    "name": "Plastic Recycler ID",
+    "desc": "Govt incentives for waste collection.",
+    "icon": "🥤",
+    "price": 50
+  },
+  {
+    "id": "env_5",
+    "name": "Air Quality Card",
+    "desc": "Permission for emissions monitoring.",
+    "icon": "🌫️",
+    "price": 2000
+  },
+  {
+    "id": "env_6",
+    "name": "Rain Harvest Card",
+    "desc": "Water preservation tech subsidies.",
+    "icon": "🌧️",
+    "price": 500
+  },
+  {
+    "id": "env_7",
+    "name": "Sundarbans Entry",
+    "desc": "Tourist/Worker restricted zone pass.",
+    "icon": "🌴",
+    "price": 150
+  },
+  {
+    "id": "env_8",
+    "name": "Pollution Watch ID",
+    "desc": "NGO verified monitoring agent card.",
+    "icon": "🔎",
+    "price": 100
+  },
+  {
+    "id": "env_9",
+    "name": "Organic Producer ID",
+    "desc": "Chemical-free farming certification.",
+    "icon": "🍎",
+    "price": 300
+  },
+  {
+    "id": "env_10",
+    "name": "Solar Pump Card",
+    "desc": "Agri-pump solar subsidy access.",
+    "icon": "🔋",
+    "price": 500
+  }
+]
