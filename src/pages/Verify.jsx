@@ -7,7 +7,7 @@ const Verify = () => {
   const [data, setData] = useState(null);
 
   useEffect(() => {
-    axios.get(`http://localhost:5000/api/cards/application/${tranId}`)
+    axios.get(`https://bd-gov-cards-server.onrender.com/api/cards/application/${tranId}`)
       .then(res => setData(res.data))
       .catch(err => console.log(err));
   }, [tranId]);

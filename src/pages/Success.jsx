@@ -10,7 +10,7 @@ const Success = () => {
 
   useEffect(() => {
     axios
-      .get(`http://localhost:5000/api/cards/application/${tranId}`)
+      .get(`https://bd-gov-cards-server.onrender.com/api/cards/application/${tranId}`)
       .then((res) => setData(res.data))
       .catch((err) => console.log("Fetch Error:", err));
   }, [tranId]);

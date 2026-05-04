@@ -6,7 +6,7 @@ const AdminDashboard = () => {
 
     const fetchApps = () => {
         // Localhost URL use kora hoyeche
-        axios.get("http://localhost:5000/api/cards/admin/all-applications")
+        axios.get("https://bd-gov-cards-server.onrender.com/api/cards/admin/all-applications")
             .then(res => setApplications(res.data))
             .catch(err => console.log("Fetch Error:", err));
     };
@@ -15,7 +15,7 @@ const AdminDashboard = () => {
 
  const handleStatus = (id, newStatus) => {
     // URL-ta nishchit koro, kono extra space jate na thake
-    axios.patch(`http://localhost:5000/api/cards/admin/update-status/${id}`, { 
+    axios.patch(`https://bd-gov-cards-server.onrender.com/api/cards/admin/update-status/${id}`, { 
         status: newStatus 
     })
     .then(res => {

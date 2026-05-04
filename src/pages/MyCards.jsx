@@ -17,7 +17,7 @@ const MyCards = () => {
             setError("");
             try {
                 // PREFIX: /api/cards MUST thakte hobe
-                const baseURL = "http://localhost:5000/api/cards";
+                const baseURL = "https://bd-gov-cards-server.onrender.com/api/cards";
                 const url = `${baseURL}/user-applications/${user.email}`;
                 
                 console.log("Fetching Data from:", url); 

@@ -13,9 +13,9 @@ const VerifyCard = () => {
   useEffect(() => {
     const verify = async () => {
       try {
-        // Ager line: const res = await axios.get(`http://localhost:5000/api/cards/verify-card/${tranId}`);
+        // Ager line: const res = await axios.get(`https://bd-gov-cards-server.onrender.com/api/cards/verify-card/${tranId}`);
         const res = await axios.get(
-          `http://localhost:5000/api/cards/verify-card/${tranId}`,
+          `https://bd-gov-cards-server.onrender.com/api/cards/verify-card/${tranId}`,
         );
         if (res.data && res.data.success) {
           setVerificationData(res.data.data);
